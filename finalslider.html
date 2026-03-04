@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Link Swiper's CSS -->
+    <link rel="stylesheet" href="swiper-bundle.min.css">
+    <link rel="stylesheet" href="final.css">
+</head>
+<body>
+   <section class="main swiper mySwiper">
+    <div class="wrapper swiper-wrapper">
+        <div class="slide swiper-slide">
+            <img src="slide1.jpg" alt="" class="images">
+            <div class="image-date">
+                <span class="text">Explore your intrasted courses</span>
+            <h2>“Teachers can open the door,<br> but you must enter it yourself.”</h2>
+            <a href="#" class="button">About Us</a>
+        
+        </div>
+
+        </div>
+        <div class="slide swiper-slide">
+          <img src="slide2.jpg" alt="" class="images">
+          <div class="image-date">
+              <span class="text">Explore your intrasted courses</span>
+          <h2>“Education's purpose is to replace<br> an empty mind with an open one.” —</h2>
+          <a href="#" class="button">About Us</a>
+      
+      </div>
+
+      </div>
+      <div class="slide swiper-slide">
+        <img src="slide3.jpg" alt="" class="images">
+        <div class="image-date">
+            <span class="text">Explore your intrasted courses</span>
+        <h2>“Education is our passport to the future, for tomorrow belongs only to the people who prepare for it today.” ...</h2>
+        <a href="#" class="button">About Us</a>
+    
+    </div>
+
+    </div>
+    <div class="slide swiper-slide">
+      <img src="slide4.jpg" alt="" class="images">
+      <div class="image-date">
+          <span class="text">Explore your intrasted courses</span>
+      <h2>United we stand, divided we fall.<br><br>-By Aesop</h2>
+      <a href="#" class="button">About Us</a>
+  
+  </div>
+
+  </div>
+  <div class="slide swiper-slide">
+    <img src="slide5.jpg" alt="" class="images">
+    <div class="image-date">
+        <span class="text">Explore your intrasted courses</span>
+    <h2>“Teachers can open the door,<br> but you must enter it yourself.”</h2>
+    <a href="#" class="button">About Us</a>
+
+</div>
+
+</div>
+
+    </div>
+    <div class="swiper-button-next nav-btn" ></div>
+    <div class="swiper-button-prev nav-btn"></div>
+    <div class="swiper-pagination"></div>
+
+   </section> 
+   <!-- Swiper JS -->
+   <script src="swiper-bundle.min.js"></script>
+    <script>
+    var swiper = new Swiper(".mySwiper", {
+      slidesPerView: 1,
+      // spaceBetween: 30,
+      loop: true,
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+    });
+  </script>
+   
+</body>
+</html>

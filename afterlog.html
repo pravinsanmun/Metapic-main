@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edukeens</title>
+    <!-- <link rel="stylesheet" href="utils.css"> -->
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto">
+    <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="swiper-bundle.min.css">
+    <link rel="stylesheet" href="final.css">
+    <link rel="stylesheet" href="signin.css">
+
+
+
+
+    <style>
+        /* Define styles for the changing words */
+        .changing-word {
+            color: blue;
+            /* Change the color as desired */
+            display: inline-block;
+            font-weight: 700;
+            font-size: 20px;
+        }
+
+        /* Define animation for letter-by-letter disappearing */
+        @keyframes fadeOut {
+            from {
+                opacity: 1;
+            }
+
+            to {
+                opacity: 0;
+            }
+        }
+
+        /* Define animation for letter-by-letter appearing */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* Apply animation to each letter */
+        .changing-word span {
+            animation: fadeOut 0.7s forwards;
+            /* Adjust the duration as needed */
+            display: inline-block;
+        }
+
+        /* Apply animation to each letter of the next word */
+        .changing-word.next-word span {
+            animation: fadeIn 0.7s forwards;
+            /* Adjust the duration as needed */
+            opacity: 0;
+        }
+    </style>
+
+
+
+<body>
+
+
+    <!-- <div class="container"></div> -->
+    <div class="totalnav">
+
+        <nav class="navigation max-width-1  ">
+
+            <div class="navleft fontsize1 ">
+                <span><img src="img11.jpg" alt=""></span>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="contact.html">About</a></li>
+                </ul>
+
+                <form action="search.html" method="get">
+                    <input type="text" class="searchbar" name="query" placeholder=" Search">
+                    <i class='bx bx-search'></i>
+                </form>
+            </div>
+
+
+
+
+
+         
+       
+
+
+
+        </nav>
+        <hr>
+
+        <nav class="nav2 max-width-1">
+            <ul>
+                <li><a href="eng.html">Engineering</a></li>
+                <li><a href="med.html">Medical</a></li>
+                <li><a href="mba.html">MBA</a></li>
+                <li><a href="arch.html">Architecture</a></li>
+                
+                <li><a href="ca.html">CA</a></li>
+            </ul>
+        </nav>
+    </div>
+    <div class="maincon">
+        <div class="con">
+            <div class="change">
+                <h1>Edukeens</h1>
+                <div class="word">
+                    <!-- HTML structure for the changing word -->
+                    <span id="changing-word" class="changing-word">Explore</span>
+
+                    <script>
+                        // Array of words to cycle through
+                        var words = ['Explore', 'MBA', 'Engineering', 'Medical', 'CA', 'Architecture']; // Add more words as needed
+                        var index = 0;
+                        var delay = 2000; // Delay between word changes in milliseconds (adjust as needed)
+                        var wordSpan = document.getElementById('changing-word');
+
+                        // Function to change the word
+                        function changeWord() {
+                            var currentWord = words[index];
+                            var nextWord = words[(index + 1) % words.length];
+
+                            // Create spans for each letter of the current word
+                            var currentWordHTML = currentWord.split('').map(function (char) {
+                                return '<span>' + char + '</span>';
+                            }).join('');
+
+                            // Create spans for each letter of the next word
+                            var nextWordHTML = nextWord.split('').map(function (char) {
+                                return '<span>' + char + '</span>';
+                            }).join('');
+
+                            // Apply classes to control animations
+                            wordSpan.className = 'changing-word';
+                            wordSpan.innerHTML = currentWordHTML;
+                            setTimeout(function () {
+                                wordSpan.className = 'changing-word next-word';
+                                wordSpan.innerHTML = nextWordHTML;
+                                index = (index + 1) % words.length;
+                            }, 500); // Delay before showing the next word (adjust as needed)
+                        }
+
+                        // Call changeWord() initially to start the loop
+                        changeWord();
+
+                        // Call changeWord() repeatedly to loop through words
+                        setInterval(changeWord, delay + 500); // Adjust delay to account for animation duration
+                    </script>
+
+                </div>
+            </div>
+            <h3>Unleashing your success</h3>
+
+            <form action="search.html" method="get">
+                <input type="text" class="searchbar" name="query" placeholder=" Explore for more">
+                <div class="green"><i class='bx bx-search'></i></div>
+
+            </form>
+            <!-- <h2>Know your path with us</h2> -->
+
+        </div>
+
+
+        <div class="conright">
+            <img src="img6.jpg" alt="">
+        </div>
+    </div>
+
+
+    <section class="main swiper mySwiper">
+        <div class="wrapper swiper-wrapper">
+            <div class="slide swiper-slide">
+                <img src="slide1.jpg" alt="" class="images">
+                <div class="image-date">
+                    <span class="text">Explore your intrasted courses</span>
+                    <h2>“Teachers can open the door,<br> but you must enter it yourself.”</h2>
+                    <a href="#" class="button">About Us</a>
+
+                </div>
+
+            </div>
+            <div class="slide swiper-slide">
+                <img src="slide2.jpg" alt="" class="images">
+                <div class="image-date">
+                    <span class="text">Explore your intrasted courses</span>
+                    <h2>“Education's purpose is to replace<br> an empty mind with an open one.” —</h2>
+                    <a href="#" class="button">About Us</a>
+
+                </div>
+
+            </div>
+            <div class="slide swiper-slide">
+                <img src="slide3.jpg" alt="" class="images">
+                <div class="image-date">
+                    <span class="text">Explore your intrasted courses</span>
+                    <h2>“Education is our passport to the future, for tomorrow belongs only to the people who prepare
+                        for it today.” ...</h2>
+                    <a href="#" class="button">About Us</a>
+
+                </div>
+
+            </div>
+            <div class="slide swiper-slide">
+                <img src="slide4.jpg" alt="" class="images">
+                <div class="image-date">
+                    <span class="text">Explore your intrasted courses</span>
+                    <h2>United we stand, divided we fall.<br><br>-By Aesop</h2>
+                    <a href="#" class="button">About Us</a>
+
+                </div>
+
+            </div>
+            <div class="slide swiper-slide">
+                <img src="slide5.jpg" alt="" class="images">
+                <div class="image-date">
+                    <span class="text">Explore your intrasted courses</span>
+                    <h2>“Teachers can open the door,<br> but you must enter it yourself.”</h2>
+                    <a href="#" class="button">About Us</a>
+
+                </div>
+
+            </div>
+
+        </div>
+        <div class="swiper-button-next nav-btn"></div>
+        <div class="swiper-button-prev nav-btn"></div>
+        <div class="swiper-pagination"></div>
+
+    </section>
+    <!-- Swiper JS -->
+    <script src="swiper-bundle.min.js"></script>
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            slidesPerView: 1,
+            // spaceBetween: 30,
+            loop: true,
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+        });
+    </script>
+
+     <!-- <div class="hower"></div> -->
+    <div class="content  max-width-1 m-auto fontsize2">
+        <div class="contentleft">
+
+            <p>I don't have words to thank this man, I'm really grateful to have this channel and website in my daily
+                routine. If you're a mere beginner, then you can trust this guy and can put your time into his content.
+                I can assure you that it'll be worth it.</p>
+            <h4>..............</h4>
+        </div>
+        <div class="contentright">
+            <p>For everyone who wants to level up their #Coding and #Dev skills - seriously, this channel is for you!
+                Both basic and advanced stacks are covered on this channel, and one can learn according to his skill
+                levels. And the icing on the cake is, everything is available for free.</p>
+            <h4>...............</h4>
+
+        </div>
+
+
+    </div>
+
+    <div class="footer1">
+        <div class="footerleft">
+            <span>logohere</span>
+            <span>Edukeens</span>
+            <div class="line"></div>
+            <div class="copy">Copyright © 2024 Edukeens.com</div>
+        </div>
+        <div class="footerright">
+
+            <ul>
+                <li><a href="www.instagram.com"><i class='bx bxl-instagram'></i></a></li>
+                <li><a href="www.facebook.com"><i class='bx bxl-facebook-square'></i></a></li>
+                <li><a href="www.youtube.com"><i class='bx bxl-youtube'></i></a></li>
+                <li><a href="www.linkedin.com"><i class='bx bxl-linkedin-square'></i></a></li>
+                <li><a href="www.twitter.com"><i class='bx bxl-twitter'></i></a></li>
+            </ul>
+
+
+        </div>
+    </div>
+
+
+
+</body>
+
+</html>
