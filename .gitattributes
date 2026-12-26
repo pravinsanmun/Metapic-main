@@ -1,0 +1,8 @@
+*.java linguist-detectable=true
+*.java linguist-language=Java
+
+*.py linguist-detectable=true
+*.py linguist-language=Python
+
+*.jsx linguist-detectable=true
+*.jsx linguist-language=JavaScript
